@@ -9,9 +9,9 @@ Requeriments inicials:
 * volem un sistema eficient, que no malgasta l'aigua per tal d'obtenir una miqueta d'aigua neta 
 
 # Primers pasos
-a. haurem de saber la pressió de l'aigua per poder triar un sistema sense bomba, amb bomba o l'entremig de tenir un reductor de pressió amb bomba.
-b. haurem de saber la qualitat d'aigua per saber quins filtres necessitem
-c. haurem de triar i medir l'espai fisic on posar l'equip (en el nostre cas, lo millor és sota la pica, per tal d'integrar l'aigua neta a l'aixeta de la cuina.) 
+1. haurem de saber la pressió de l'aigua per poder triar un sistema sense bomba, amb bomba o l'entremig de tenir un reductor de pressió amb bomba.
+1. haurem de saber la qualitat d'aigua per saber quins filtres necessitem
+1. haurem de triar i medir l'espai fisic on posar l'equip (en el nostre cas, lo millor és sota la pica, per tal d'integrar l'aigua neta a l'aixeta de la cuina.) 
 
 # Fons d'informació
 * Viquipedia
