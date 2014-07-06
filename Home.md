@@ -28,9 +28,10 @@ Aígua és vida i es crucial que tinguem la millor qualitat d'aigua per tenir un
 
 # Segons passos
 1. Quin model d'instal·lació triem?
+
 * [Blog Agua es Pasión] (http://www.aguapasion.es/blog/guia-compra-osmosis/49120-que-modelo-interesa)
-* [Foro de TodosExpertos] (http://www.todoexpertos.com/categorias/casa-y-jardin/fontaneria/respuestas/2503169/comparativa-sobre-marcas-de-osmosis-inversa): 
-> Para elegir un equipo adecuado, se necesita saber la calidad y presión del agua de entrada. Con esos datos podemos ir decantándonos por unos modelos u otros
+* [Foro de TodosExpertos] (http://www.todoexpertos.com/categorias/casa-y-jardin/fontaneria/respuestas/2503169/comparativa-sobre-marcas-de-osmosis-inversa): > Para elegir un equipo adecuado, se necesita saber la calidad y presión del agua de entrada. Con esos datos podemos ir decantándonos por unos modelos u otros
+
 > Ejemplo:
 > * CON BOMBA: si la presión de entrada es insuficiente (- 4kgs)
 > * CON U.V.: si el agua procede de pozo
