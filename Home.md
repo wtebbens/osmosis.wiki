@@ -6,7 +6,10 @@ On: Arenys de Mar
 
 # Introducció al aigua pura
 [Resum] (https://github.com/wtebbens/osmosis/wiki/El-Agua-y-Tu-Salud) del libre "_El Agua y Tu Salud_", Allen E. Bank y Carlson Wade.
+Aígua és vida i es crucial que tinguem la millor qualitat d'aigua per tenir una bona salut.
 
+# Qualitat d'aigua
+(aqui falta tenir referencies de la qualitat de l'aigua que ens arriba a Arenys de Mar.)
 
 # Requeriments basics:
 * volem tenir aigua potable i saludable, sense residus. En el nostre cas actual estem comprant garafes d'aigua que no ens agrada ni per la logistica, el cost monetari i ambiental, l'espai que ocupa a casa, ni el model de privatització d'aigua. La solució més ben feta será instal·lar un equip d'osmosi inversa
