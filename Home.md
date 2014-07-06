@@ -5,7 +5,7 @@ Objectiu: instal·lar un sistema d'osmosis inversa domestic
 On: Arenys de Mar
 
 # Introducció al aigua pura
-Resum del libre "_El Agua y Tu Salud_", Allen E. Bank y Carlson Wade.
+[Resum] (https://github.com/wtebbens/osmosis/wiki/El-Agua-y-Tu-Salud) del libre "_El Agua y Tu Salud_", Allen E. Bank y Carlson Wade.
 
 
 # Requeriments basics:
