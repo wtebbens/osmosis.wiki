@@ -28,6 +28,6 @@ On: Arenys de Mar
 * [Blog Agua es Pasión] (http://www.aguapasion.es/blog/guia-compra-osmosis/49120-que-modelo-interesa)
 
 # Botigues on comprar
-* [Yukane.es](http://www.yukane.es/tienda-online/osmosis-inversa-c-21.html?osCsid=ghi5qhiev0dho7pdaqgfegr8r5)
+* [Yukane.es](http://www.yukane.es/tienda-online/osmosis-inversa-equipos-c-21_36.html)
 * 
 
