@@ -1,9 +1,9 @@
-Benvinguts a l'osmosis wiki!
+Benvinguts a l'osmosi wiki!
 
-Objectiu: **instal·lar un sistema d'osmosis inversa domestic**
+Objectiu: **instal·lar un sistema d'osmosi inversa domestic**
 
 # Introducció al aigua pura
-[Resum] (https://github.com/wtebbens/osmosis/wiki/El-Agua-y-Tu-Salud) del libre "_El Agua y Tu Salud_", Allen E. Bank y Carlson Wade. Encara que el llibre no és el més actual ni profunditza massa, ens dona una idea de la contaminació de l'aigua i les maneres per purificar-ho. Aígua és vida i es crucial que tinguem la millor qualitat d'aigua per tenir una bona salut. Aquest llibre proposa que el millor és l'aigua pura (destil·lada). Malgrat això pensem que l'instal·lació d'un equip d'osmosis inversa és més factible i sent de cinc etapes combina l'osmosi amb quatre procesos de purificació complementaris per arribar a un aigua molt neta i saludable.
+[Resum] (https://github.com/wtebbens/osmosis/wiki/El-Agua-y-Tu-Salud) del libre "_El Agua y Tu Salud_", Allen E. Bank y Carlson Wade. Encara que el llibre no és el més actual ni profunditza massa, ens dona una idea de la contaminació de l'aigua i les maneres per purificar-ho. Aígua és vida i es crucial que tinguem la millor qualitat d'aigua per tenir una bona salut. Aquest llibre proposa que el millor és l'aigua pura (destil·lada). Malgrat això pensem que l'instal·lació d'un equip d'osmosi inversa és més factible i sent de cinc etapes combina l'osmosi amb quatre procesos de purificació complementaris per arribar a un aigua molt neta i saludable.
 
 # Requeriments basics:
 * volem tenir aigua potable i saludable, sense residus. En el nostre cas actual estem comprant garafes d'aigua que no ens agrada ni per la logistica, el cost monetari i ambiental, l'espai que ocupa a casa, ni el model de privatització d'aigua. La solució més ben feta será instal·lar un equip d'osmosi inversa
@@ -32,7 +32,6 @@ Hi han tres games:
 >  *   Más caudal y producción nominal para altas necesidades abastecimento de agua.
 >  *   Menor rechazo de agua.
 
- 
 
 * [Foro de TodosExpertos] (http://www.todoexpertos.com/categorias/casa-y-jardin/fontaneria/respuestas/2503169/comparativa-sobre-marcas-de-osmosis-inversa): > Para elegir un equipo adecuado, se necesita saber la calidad y presión del agua de entrada. Con esos datos podemos ir decantándonos por unos modelos u otros
 
