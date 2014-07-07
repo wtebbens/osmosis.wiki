@@ -1,35 +1,39 @@
-Welcome at the osmosis wiki!
+Benvinguts a l'osmosis wiki!
 
-Objectiu: instal·lar un sistema d'osmosis inversa domestic
-
-On: Arenys de Mar
+Objectiu: **instal·lar un sistema d'osmosis inversa domestic**
 
 # Introducció al aigua pura
-[Resum] (https://github.com/wtebbens/osmosis/wiki/El-Agua-y-Tu-Salud) del libre "_El Agua y Tu Salud_", Allen E. Bank y Carlson Wade.
-Aígua és vida i es crucial que tinguem la millor qualitat d'aigua per tenir una bona salut.
-
-# Qualitat d'aigua
-(aqui falta tenir referencies de la qualitat de l'aigua que ens arriba a Arenys de Mar.)
+[Resum] (https://github.com/wtebbens/osmosis/wiki/El-Agua-y-Tu-Salud) del libre "_El Agua y Tu Salud_", Allen E. Bank y Carlson Wade. Encara que el llibre no és el més actual ni profunditza massa, ens dona una idea de la contaminació de l'aigua i les maneres per purificar-ho. Aígua és vida i es crucial que tinguem la millor qualitat d'aigua per tenir una bona salut. Aquest llibre proposa que el millor és l'aigua pura (destil·lada).
 
 # Requeriments basics:
 * volem tenir aigua potable i saludable, sense residus. En el nostre cas actual estem comprant garafes d'aigua que no ens agrada ni per la logistica, el cost monetari i ambiental, l'espai que ocupa a casa, ni el model de privatització d'aigua. La solució més ben feta será instal·lar un equip d'osmosi inversa
 * no cal purificar tot l'aigua de casa: per la dutxa i altres usos ja està bé l'aigua que rebrem
 * volem un sistema eficient, que no malgasta l'aigua per obtenir una miqueta d'aigua neta
 
-# Primers pasos
-1. hauriem de saber la pressió de l'aigua per poder triar un sistema sense bomba, amb bomba o l'entremig de tenir un reductor de pressió amb bomba.
-1. hauriem de saber la qualitat de l'aigua per saber quins filtres necessitem realment
-1. hauriem de triar i medir l'espai fisic on posar l'equip (en el nostre cas, lo millor és sota la pica, per tal d'integrar l'aigua neta a l'aixeta de la cuina.) 
+# Primer pas: analisis de la situació inicial
+1. **Qualitat d'aigua**: aqui falta tenir referencies de la qualitat de l'aigua que ens arriba a Arenys de Mar. <To Do>
+1. hauriem de saber la **pressió de l'aigua** per poder triar un sistema sense bomba, amb bomba o l'entremig de tenir un reductor de pressió amb bomba. <manometro comprat a Yucane.es>
+1. hauriem de saber la **qualitat de l'aigua** per saber quins filtres necessitem realment. Per les diferents instal·lacions d'osmosis inversa hauriem de sapiguer en concret el nombre de particules de solids per millió (TDS ppm). Hi han medidors de conductivitat que medeixen això. <medidor TDS comprat a Yukane.es>
+1. hauriem de triar i **medir l'espai fisic** on posar l'equip (per nosaltres lo millor és sota la pica, per tal d'integrar l'aigua neta a l'aixeta de la cuina.) 
 
 # Fons d'informació
 * [Viquipedia] (http://es.wikipedia.org/wiki/%C3%93smosis)
 * [Foros Agua es Pasión] (http://www.aguapasion.es/)
-* 
+* ...
 
-# Segons passos
-1. Quin model d'instal·lació triem?
+# Segon pas: Quin model d'instal·lació triem?
 
 * [Blog Agua es Pasión] (http://www.aguapasion.es/blog/guia-compra-osmosis/49120-que-modelo-interesa)
+Hi han tres games: 
+> 1. la **gama bàsica**: Máquinas de osmosis de cinco etapas, sencillas, sin funcionalidades añadidas y con los consumibles más económicos. Estás máquinas utilizan membranas y filtros Estándar y membranas Green Filter. Con estos accesorios la calidad de la ósmosis está garantizada, pero  el mantenimiento y cambio de los mismos se tendrá que realizar más a menudo. Estos modelos son: Proline y Ecoplus.
+> 1. la **gama alta**: Máquinas compactas, con filtros y membranas de las mejores calidades y con amplias funcionalidades como la CM, Lady Water, Ultra, Magma y Sintra. Estás máquinas llevan los mejores consumibles del mercado, por lo tanto su vida útil es mucho mayor.
+> 1. la **gama superior**: Máquinas de flujo directo o para aguas especiales, tales como Greta, Binature, Alison. Esta gama incorpora todo lo de la anterior, más añadidos específicos para tratar necesidades puntuales.   
+>  *  Filtros y membranas de más amplio espectro de filtración para aguas especiales.
+>  *   Más caudal y producción nominal para altas necesidades abastecimento de agua.
+>  *   Menor rechazo de agua.
+
+ 
+
 * [Foro de TodosExpertos] (http://www.todoexpertos.com/categorias/casa-y-jardin/fontaneria/respuestas/2503169/comparativa-sobre-marcas-de-osmosis-inversa): > Para elegir un equipo adecuado, se necesita saber la calidad y presión del agua de entrada. Con esos datos podemos ir decantándonos por unos modelos u otros
 
 > Ejemplo:
