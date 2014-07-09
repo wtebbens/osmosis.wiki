@@ -11,14 +11,26 @@ Objectiu: **instal·lar un sistema d'osmosi inversa domestic**
 * volem un sistema eficient, que no malgasta l'aigua per obtenir una miqueta d'aigua neta
 
 # Primer pas: analisis de la situació inicial
-1. **Qualitat d'aigua**: aqui falta tenir referencies de la qualitat de l'aigua que ens arriba a Arenys de Mar. (To Do)
-1. hauriem de saber la **pressió de l'aigua** per poder triar un sistema sense bomba, amb bomba o l'entremig de tenir un reductor de pressió amb bomba. La pressió pot variar entre veïns del mateix poble i dins de casa entre diferents plantes (manometro comprat a Yucane.es)
-  * pressió de l'aigua a la nostra cuina: unos 5 bars
-1. hauriem de saber la **qualitat de l'aigua** per saber quins filtres necessitem realment. Per les diferents instal·lacions d'osmosis inversa hauriem de sapiguer en concret el nombre de particules de solids per millió (TDS ppm). Hi han medidors de conductivitat que medeixen això. (medidor TDS comprat a Yukane.es)
+A. **Qualitat d'aigua**: aqui falta tenir referencies de la qualitat de l'aigua que ens arriba a Arenys de Mar. (To Do)
+
+B. hauriem de saber la **pressió de l'aigua** per poder triar un sistema sense bomba, amb bomba o l'entremig de tenir un reductor de pressió amb bomba. La pressió pot variar entre veïns del mateix poble i dins de casa entre diferents plantes (manometro comprat a Yucane.es)
+
+* pressió de l'aigua a la nostra cuina: unos 5 bars
+
+> Si su presión está comprendida entre:
+>   * 1 a 2,5 bares: ósmosis con bomba.
+>   * 2,5 y 3,5 bares: ósmosis con bomba y reductor de presión para preservar el correcto funcionamiento de esta.
+>   * 3,5 y 6 bares: ósmosis sin bomba.
+>   * mayor de 6 bares: ósmosis sin bomba y reductor de presión.
+
+Conclusió: triarem un model **sense** bomba i no gastarem energia electrica :)
+
+C. hauriem de saber la **qualitat de l'aigua** per saber quins filtres necessitem realment. Per les diferents instal·lacions d'osmosis inversa hauriem de sapiguer en concret el nombre de particules de solids per millió (TDS ppm). Hi han medidors de conductivitat que medeixen això. (medidor TDS comprat a Yukane.es)
   * TDS de l'aigua de l'aixeta: unos 300 ppm
   * TDS de l'aigua mineral natural del manantial Aiguaneu (Eroski): 133 ppm
   * TDS de l'aigua osmotitzada dels veïns Nuria i Alfred (3 etapes): 33 ppm
-1. hauriem de triar i **medir l'espai fisic** on posar l'equip (per nosaltres lo millor és sota la pica, per tal d'integrar l'aigua neta a l'aixeta de la cuina.) 
+
+D. hauriem de triar i **medir l'espai fisic** on posar l'equip (per nosaltres lo millor és sota la pica, per tal d'integrar l'aigua neta a l'aixeta de la cuina.) 
 
 # Fons d'informació
 * [Viquipedia] (http://es.wikipedia.org/wiki/%C3%93smosis)
@@ -52,5 +64,7 @@ Hi han tres games:
 
 # Botigues on comprar
 * [Yukane.es](http://www.yukane.es/tienda-online/osmosis-inversa-equipos-c-21_36.html)
+* [Aguabona] (http://www.aguabona.com/index.jsp?articulo=Osm_SB&accion=producto): 120 €
+* [Solostocks: CM Compacta sense bomba] (http://www.solostocks.com/venta-productos/equipos-domesticos-tratamiento-agua/descalcificadores-purificadores-agua/osmosis-inversa-compacta-sin-bomba-con-filtros-certificados-nsf-8255898): 187 €
 * 
 
