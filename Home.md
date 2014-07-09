@@ -12,8 +12,12 @@ Objectiu: **instal·lar un sistema d'osmosi inversa domestic**
 
 # Primer pas: analisis de la situació inicial
 1. **Qualitat d'aigua**: aqui falta tenir referencies de la qualitat de l'aigua que ens arriba a Arenys de Mar. (To Do)
-1. hauriem de saber la **pressió de l'aigua** per poder triar un sistema sense bomba, amb bomba o l'entremig de tenir un reductor de pressió amb bomba. (manometro comprat a Yucane.es)
+1. hauriem de saber la **pressió de l'aigua** per poder triar un sistema sense bomba, amb bomba o l'entremig de tenir un reductor de pressió amb bomba. La pressió pot variar entre veïns del mateix poble i dins de casa entre diferents plantes (manometro comprat a Yucane.es)
+  * pressió de l'aigua a la nostra cuina: unos 5 bars
 1. hauriem de saber la **qualitat de l'aigua** per saber quins filtres necessitem realment. Per les diferents instal·lacions d'osmosis inversa hauriem de sapiguer en concret el nombre de particules de solids per millió (TDS ppm). Hi han medidors de conductivitat que medeixen això. (medidor TDS comprat a Yukane.es)
+  * TDS de l'aigua de l'aixeta: unos 300 ppm
+  * TDS de l'aigua mineral natural del manantial Aiguaneu (Eroski): 133 ppm
+  * TDS de l'aigua osmotitzada dels veïns Nuria i Alfred (3 etapes): 33 ppm
 1. hauriem de triar i **medir l'espai fisic** on posar l'equip (per nosaltres lo millor és sota la pica, per tal d'integrar l'aigua neta a l'aixeta de la cuina.) 
 
 # Fons d'informació
