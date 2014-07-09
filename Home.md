@@ -66,5 +66,6 @@ Hi han tres games:
 * [Yukane.es](http://www.yukane.es/tienda-online/osmosis-inversa-equipos-c-21_36.html)
 * [Aguabona] (http://www.aguabona.com/index.jsp?articulo=Osm_SB&accion=producto): 120 €
 * [Solostocks: CM Compacta sense bomba] (http://www.solostocks.com/venta-productos/equipos-domesticos-tratamiento-agua/descalcificadores-purificadores-agua/osmosis-inversa-compacta-sin-bomba-con-filtros-certificados-nsf-8255898): 187 €
-* 
+* [Ultra CS] (http://www.h2agua.com/purificador-ultra/): 
+* [Magma] (http://www.h2agua.com/purificador-magma/): 
 
