@@ -62,11 +62,12 @@ Hi han tres games:
 > * FILTROS: de calidad contrastada
 > * Entre otras muchas cosas, ante todo lo primordial es que la empresa tenga servicio postventa y no tengas que buscarte tu la vida 
 
+* Ratio de recuperació: (aigua osmotitzada):(aigua rebutjada): depen de la qualitat i pressió de l'aigua i de la maquina. Les maquines compactes acostumen a ser més eficients. Bo es si arriba al voltant del 1:1
+
 # Botigues on comprar
 * [Yukane.es](http://www.yukane.es/tienda-online/osmosis-inversa-equipos-c-21_36.html)
 * [Aguabona 5 etapes] (http://www.aguabona.com/index.jsp?articulo=Osm_SB&accion=producto): 120 €
 * [Aguabona compacte 5 etapes carenada] (http://www.aguabona.com/index.jsp?articulo=OC_SB_Ag&accion=producto): 225 €
-* [Solostocks: CM Compacta sense bomba] (http://www.solostocks.com/venta-productos/equipos-domesticos-tratamiento-agua/descalcificadores-purificadores-agua/osmosis-inversa-compacta-sin-bomba-con-filtros-certificados-nsf-8255898): 187 €
+* [Solostocks: CM Compacta sense bomba Sailboat] (http://www.solostocks.com/venta-productos/equipos-domesticos-tratamiento-agua/descalcificadores-purificadores-agua/osmosis-inversa-compacta-sin-bomba-con-filtros-certificados-nsf-8255898): 187 € | [165 €](http://www.shophogar.es/FichaArticulo~x~Osmosis-inversa-compacta-5-etapas-modelo-Sailboat-de-ATH-~IDArticulo~3546.html) (ratio: ca. 1:4)
 * [Ultra CS] (http://www.h2agua.com/purificador-ultra/): 
 * [Magma] (http://www.h2agua.com/purificador-magma/): 
-
