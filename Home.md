@@ -69,7 +69,7 @@ Hi han tres games:
 * [Yukane.es](http://www.yukane.es/tienda-online/osmosis-inversa-equipos-c-21_36.html)
 * [Aguabona 5 etapes] (http://www.aguabona.com/index.jsp?articulo=Osm_SB&accion=producto): 120 €
 * [Aguabona compacte 5 etapes carenada] (http://www.aguabona.com/index.jsp?articulo=OC_SB_Ag&accion=producto): 225 €
-* [Compacta sense bomba CM CS de Ionfilter](http://www.laboutiquedelhogar.es/osmosis-inversa-domestica-compacta-cm-sin-bomba.html) | [Solostocks: 220€](http://www.solostocks.com/venta-productos/equipos-domesticos-tratamiento-agua/descalcificadores-purificadores-agua/osmosis-inversa-5-etapas-cm-classic-compacta-sin-bomba-9398328) | [204](http://www.e-purificador.es/osmosis-compacta/60-osmosis-domestica-compacta-cm.html) (ratio: 1:4)
+* [Compacta sense bomba CM CS de Ionfilter](http://www.laboutiquedelhogar.es/osmosis-inversa-domestica-compacta-cm-sin-bomba.html) | [Solostocks: 265€](http://www.solostocks.com/venta-productos/equipos-domesticos-tratamiento-agua/descalcificadores-purificadores-agua/osmosis-inversa-5-etapas-cm-classic-compacta-sin-bomba-9398328) | [204](http://www.e-purificador.es/osmosis-compacta/60-osmosis-domestica-compacta-cm.html) (ratio: 1:4)
 * [Compacta Sailboatd de ATH: 187 €](http://www.solostocks.com/venta-productos/equipos-domesticos-tratamiento-agua/descalcificadores-purificadores-agua/osmosis-inversa-compacta-sin-bomba-con-filtros-certificados-nsf-8255898)  | [165 €](http://www.shophogar.es/FichaArticulo~x~Osmosis-inversa-compacta-5-etapas-modelo-Sailboat-de-ATH-~IDArticulo~3546.html) (ratio: ca. 1:4)
 * [Ultra CS] (http://www.h2agua.com/purificador-ultra/): 
 * [Magma] (http://www.h2agua.com/purificador-magma/): 
