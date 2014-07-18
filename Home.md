@@ -74,7 +74,6 @@ Hi han tres games:
 * [Ultra CS] (http://www.h2agua.com/purificador-ultra/): 
 * [Magma] (http://www.h2agua.com/purificador-magma/): 
 * [Evolution II](http://www.ideagua.com/ampliaproducto.asp?fam=24&subfam=1&cod=288&page=&trat=2) 470€
-* [Compacta Integrada Victory](http://www.osmolightpieces.com/es/plantas-de-osmosis-inversa/167-osmosis-compacta-integrada-sailboat-con-bomba.html): 190€
+* [Compacta Integrada Victory](http://www.osmolightpieces.com/es/plantas-de-osmosis-inversa/167-osmosis-compacta-integrada-sailboat-con-bomba.html): 190€ | [Osmopur compacta](http://www.e-purificador.es/osmosis-compacta/14-osmosis-domestica-osmopur.html): 150€ (ratio: ca. 1:4)
 * [Genius sense bomba compacta 75GPD](http://www.depuradoras.es/productos/ofertas/osmosis-inversa-genius-compact-1450-detalle): 160€
 * [Hidrotek compacta RO-50G-NT02](http://www.depuragua.com/fr/home/50-osmose-inverse-residentiel-compact-pompe-n02t.html): 139€
-* [Osmopur compacta](http://www.e-purificador.es/osmosis-compacta/14-osmosis-domestica-osmopur.html): 150€ (ratio: ca. 1:4)
