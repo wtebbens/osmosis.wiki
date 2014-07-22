@@ -77,3 +77,6 @@ Hi han tres games:
 * [Compacta Integrada Victory](http://www.osmolightpieces.com/es/plantas-de-osmosis-inversa/167-osmosis-compacta-integrada-sailboat-con-bomba.html): 190€ | [Osmopur compacta](http://www.e-purificador.es/osmosis-compacta/14-osmosis-domestica-osmopur.html): 150€ (ratio: ca. 1:4)
 * [Genius sense bomba compacta 75GPD](http://www.depuradoras.es/productos/ofertas/osmosis-inversa-genius-compact-1450-detalle): 160€
 * [Hidrotek compacta RO-50G-NT02](http://www.depuragua.com/fr/home/50-osmose-inverse-residentiel-compact-pompe-n02t.html): 139€
+
+# La meva elecció
+Tenint en compte molts dels variables que hem vist abans, he triat un model compacte i conegut, amb els filtres i membrana de tamanys estandards, que facilitarà el manteniment. El model en concret és la [CM CS de Ionfilter](http://www.e-purificador.es/osmosis-compacta/60-osmosis-domestica-compacta-cm.html), per 204 Euros (incl IVA) està prou bé. Pot ser que hi ha models que son una mica més eficients en el consum d'aigua, però venen amb preus molt més elevats. En la mateixa botiga online [e-purificador.es](http://www.e-purificador.es/grifos-osmosis/58-grifo-3-vias-osmosis.html) he triat també una aixeta de tres vies, per substituir la que tenim. 
