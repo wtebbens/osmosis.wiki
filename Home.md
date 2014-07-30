@@ -3,17 +3,17 @@ Benvinguts a l'osmosi wiki!
 Objectiu: **instal·lar un sistema d'osmosi inversa domestic**
 
 # Introducció al aigua pura
-[Resum] (https://github.com/wtebbens/osmosis/wiki/El-Agua-y-Tu-Salud) del libre "_El Agua y Tu Salud_", Allen E. Bank y Carlson Wade. Encara que el llibre no és el més actual ni profunditza massa, ens dona una idea de la contaminació de l'aigua i les maneres per purificar-ho. Aígua és vida i es crucial que tinguem la millor qualitat d'aigua per tenir una bona salut. Aquest llibre proposa que el millor és l'aigua pura (destil·lada). Malgrat això pensem que l'instal·lació d'un equip d'osmosi inversa és més factible i sent de cinc etapes combina l'osmosi amb quatre procesos de purificació complementaris per arribar a un aigua molt neta i saludable.
+[Resum] (https://github.com/wtebbens/osmosis/wiki/El-Agua-y-Tu-Salud) del llibre "_El Agua y Tu Salud_", Allen E. Bank y Carlson Wade. Encara que el llibre no és el més actual ni profunditza massa, ens dona una idea de la contaminació de l'aigua i les maneres per purificar-ho. Aígua és vida i es crucial que tinguem la millor qualitat d'aigua per tenir una bona salut. Aquest llibre proposa que el millor és l'aigua pura (destil·lada). Malgrat això pensem que l'instal·lació d'un equip d'osmosi inversa és més factible i sent de cinc etapes combina l'osmosi amb quatre processos de purificació complementaris per arribar a un aigua molt neta i saludable.
 
-# Requeriments basics:
-* volem tenir aigua potable i saludable, sense residus. En el nostre cas actual estem comprant garafes d'aigua que no ens agrada ni per la logistica, el cost monetari i ambiental, l'espai que ocupa a casa, ni el model de privatització d'aigua. La solució més ben feta será instal·lar un equip d'osmosi inversa
+# Requeriments bàsics:
+* volem tenir aigua potable i saludable, sense residus. En el nostre cas actual estem comprant garrafes d'aigua que no ens agrada ni per la logística, el cost monetari i ambiental, l'espai que ocupa a casa, ni el model de privatització d'aigua. La solució més ben feta serà instal·lar un equip d'osmosi inversa
 * no cal purificar tot l'aigua de casa: per la dutxa i altres usos ja està bé l'aigua que rebrem
 * volem un sistema eficient, que no malgasta l'aigua per obtenir una miqueta d'aigua neta
 
-# Primer pas: analisis de la situació inicial
-A. **Qualitat d'aigua**: aqui falta tenir referencies de la qualitat de l'aigua que ens arriba a Arenys de Mar. (To Do)
+# Primer pas: anàlisis de la situació inicial
+A. **Qualitat d'aigua**: aquí falta tenir referencies de la qualitat de l'aigua que ens arriba a Arenys de Mar. (To Do)
 
-B. hauriem de saber la **pressió de l'aigua** per poder triar un sistema sense bomba, amb bomba o l'entremig de tenir un reductor de pressió amb bomba. La pressió pot variar entre veïns del mateix poble i dins de casa entre diferents plantes (manometro comprat a Yucane.es)
+B. hauríem de saber la **pressió de l'aigua** per poder triar un sistema sense bomba, amb bomba o l'entremig de tenir un reductor de pressió amb bomba. La pressió pot variar entre veïns del mateix poble i dins de casa entre diferents plantes (manometro comprat a Yucane.es)
 
 * pressió de l'aigua a la nostra cuina: unos 5 bars
 
@@ -25,12 +25,13 @@ B. hauriem de saber la **pressió de l'aigua** per poder triar un sistema sense 
 
 Conclusió: triarem un model **sense** bomba i no gastarem energia electrica :)
 
-C. hauriem de saber la **qualitat de l'aigua** per saber quins filtres necessitem realment. Per les diferents instal·lacions d'osmosis inversa hauriem de sapiguer en concret el nombre de particules de solids per millió (TDS ppm). Hi han medidors de conductivitat que medeixen això. (medidor TDS comprat a Yukane.es)
+C. hauríem de saber la **qualitat de l'aigua** per saber quins filtres necessitem realment. Per les diferents instal·lacions d'osmosis inversa hauríem de sapiguer en concret el nombre de partícules de sòlids per milió (TDS ppm). Hi han medidors de conductivitat que mesuren això. (medidor TDS comprat a Yukane.es)
   * TDS de l'aigua de l'aixeta: unos 300 ppm
   * TDS de l'aigua mineral natural del manantial Aiguaneu (Eroski): 133 ppm
   * TDS de l'aigua osmotitzada dels veïns Nuria i Alfred (3 etapes): 33 ppm
+  * dureça de l'aigua: 13 ºF (menys de 15 ºF es considera aigua blanda)
 
-D. hauriem de triar i **medir l'espai fisic** on posar l'equip (per nosaltres lo millor és sota la pica, per tal d'integrar l'aigua neta a l'aixeta de la cuina.) 
+D. hauríem de triar i **medir l'espai físic** on posar l'equip (per nosaltres lo millor és sota la pica, per tal d'integrar l'aigua neta a l'aixeta de la cuina.) 
 
 # Fons d'informació
 * [Viquipedia] (http://es.wikipedia.org/wiki/%C3%93smosis)
@@ -63,7 +64,7 @@ Hi han tres games:
 > * FILTROS: de calidad contrastada
 > * Entre otras muchas cosas, ante todo lo primordial es que la empresa tenga servicio postventa y no tengas que buscarte tu la vida 
 
-* Ratio de recuperació: (aigua osmotitzada):(aigua rebutjada): depen de la qualitat i pressió de l'aigua i de la maquina. Les maquines compactes acostumen a ser més eficients. Bo es si arriba al voltant del 1:1
+* Ratio de recuperació: (aigua osmotitzada):(aigua rebutjada): depèn de la qualitat i pressió de l'aigua i de la maquina. Les maquines compactes acostumen a ser més eficients. Bo es si arriba al voltant del 1:1
 
 # Botigues on comprar
 * [Yukane.es](http://www.yukane.es/tienda-online/osmosis-inversa-equipos-c-21_36.html)
@@ -79,4 +80,15 @@ Hi han tres games:
 * [Hidrotek compacta RO-50G-NT02](http://www.depuragua.com/fr/home/50-osmose-inverse-residentiel-compact-pompe-n02t.html): 139€
 
 # La meva elecció
-Tenint en compte molts dels variables que hem vist abans, he triat un model compacte i conegut, amb els filtres i membrana de tamanys estandards, que facilitarà el manteniment. El model en concret és la [CM CS de Ionfilter](http://www.e-purificador.es/osmosis-compacta/60-osmosis-domestica-compacta-cm.html), per 204 Euros (incl IVA) està prou bé. Pot ser que hi ha models que son una mica més eficients en el consum d'aigua, però venen amb preus molt més elevats. En la mateixa botiga online [e-purificador.es](http://www.e-purificador.es/grifos-osmosis/58-grifo-3-vias-osmosis.html) he triat també una aixeta de tres vies, per substituir la que tenim. 
+Tenint en compte molts dels variables que hem vist abans, he triat un model compacte i conegut, amb els filtres i membrana de tamanys estàndards, que facilitarà el manteniment. El model en concret és la [CM CS de Ionfilter](http://www.e-purificador.es/osmosis-compacta/60-osmosis-domestica-compacta-cm.html), per 204 Euros (incl IVA) està prou bé. Pot ser que hi ha models que son una mica més eficients en el consum d'aigua, però venen amb preus molt més elevats. En la mateixa botiga online [e-purificador.es](http://www.e-purificador.es/grifos-osmosis/58-grifo-3-vias-osmosis.html) he triat també una aixeta de tres vies, per substituir la que tenim. 
+
+# Instal·lació
+He substituït l'aixeta per la nova de tres vies. He connectat l'entrada d'aigua, la sortida de desaigüe i la sortida a l'aixeta d'aigua osmotitzada. No és la meva feina habitual i m'ha costat dues hores. 
+
+Després he fet la neteja de tot l'equip (la "higienització") i he muntat el filtre d'osmosis en el seu cartutxo. Aquest procés de neteja s'ha de fer cada any quan canviàs els filtres i cada aprox. 3 anys quan canvies l'element d'osmosis. Doncs també m'ha costat unes 2 hores. I millor fer-ho ben fet, que deixar residus del desinfectant dins de la maquina ;-)
+
+Mesures que he prés a l'aigua osmotitzada:
+* pH: 6,8
+* clor lliure: 0 (molt baix)
+* alcalinitat: molt baix
+* T.D.S.: 24 ppm
