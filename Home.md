@@ -92,3 +92,4 @@ Mesures que he prés a l'aigua osmotitzada:
 * clor lliure: 0 (molt baix)
 * alcalinitat: molt baix
 * T.D.S.: 24 ppm
+![](https://cloud.githubusercontent.com/assets/1379620/3751319/358c3be8-17fe-11e4-90d3-25b3cb3d8396.png)
