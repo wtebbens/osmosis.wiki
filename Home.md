@@ -80,10 +80,14 @@ Hi han tres games:
 * [Hidrotek compacta RO-50G-NT02](http://www.depuragua.com/fr/home/50-osmose-inverse-residentiel-compact-pompe-n02t.html): 139€
 
 # La meva elecció
-![](https://cloud.githubusercontent.com/assets/1379620/3751266/8f6c50cc-17fd-11e4-81ff-0a64ed1cbd34.png)Tenint en compte molts dels variables que hem vist abans, he triat un model compacte i conegut, amb els filtres i membrana de tamanys estàndards, que facilitarà el manteniment. El model en concret és la [CM CS de Ionfilter](http://www.e-purificador.es/osmosis-compacta/60-osmosis-domestica-compacta-cm.html), per 204 Euros (incl IVA) està prou bé. Pot ser que hi ha models que son una mica més eficients en el consum d'aigua, però venen amb preus molt més elevats. En la mateixa botiga online [e-purificador.es](http://www.e-purificador.es/grifos-osmosis/58-grifo-3-vias-osmosis.html) he triat també una aixeta de tres vies, per substituir la que tenim. 
+![](https://cloud.githubusercontent.com/assets/1379620/3751266/8f6c50cc-17fd-11e4-81ff-0a64ed1cbd34.png)
+
+Tenint en compte molts dels variables que hem vist abans, he triat un model compacte i conegut, amb els filtres i membrana de tamanys estàndards, que facilitarà el manteniment. El model en concret és la [CM CS de Ionfilter](http://www.e-purificador.es/osmosis-compacta/60-osmosis-domestica-compacta-cm.html), per 204 Euros (incl IVA) està prou bé. Pot ser que hi ha models que son una mica més eficients en el consum d'aigua, però venen amb preus molt més elevats. En la mateixa botiga online [e-purificador.es](http://www.e-purificador.es/grifos-osmosis/58-grifo-3-vias-osmosis.html) he triat també una aixeta de tres vies, per substituir la que tenim. 
 
 # Instal·lació
-![](https://cloud.githubusercontent.com/assets/1379620/3751270/9237fb6c-17fd-11e4-8433-a5e64626b807.png)He substituït l'aixeta per la nova de tres vies. He connectat l'entrada d'aigua, la sortida de desaigüe i la sortida a l'aixeta d'aigua osmotitzada. No és la meva feina habitual i m'ha costat dues hores. 
+![](https://cloud.githubusercontent.com/assets/1379620/3751270/9237fb6c-17fd-11e4-8433-a5e64626b807.png)
+
+He substituït l'aixeta per la nova de tres vies. He connectat l'entrada d'aigua, la sortida de desaigüe i la sortida a l'aixeta d'aigua osmotitzada. No és la meva feina habitual i m'ha costat dues hores. 
 
 Després he fet la neteja de tot l'equip (la "higienització") i he muntat el filtre d'osmosis en el seu cartutxo. Aquest procés de neteja s'ha de fer cada any quan canviàs els filtres i cada aprox. 3 anys quan canvies l'element d'osmosis. Doncs també m'ha costat unes 2 hores. I millor fer-ho ben fet, que deixar residus del desinfectant dins de la maquina ;-)
 
@@ -91,5 +95,6 @@ Mesures que he prés a l'aigua osmotitzada:
 * pH: 6,8
 * clor lliure: 0 (molt baix)
 * alcalinitat: molt baix
-* T.D.S.: 24 ppm
+* T.D.S.: 24 ppm (molt bo, en comparació amb els valors presentats a l'inici)
+
 ![](https://cloud.githubusercontent.com/assets/1379620/3751319/358c3be8-17fe-11e4-90d3-25b3cb3d8396.png)
