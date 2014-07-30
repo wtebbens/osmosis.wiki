@@ -3,7 +3,7 @@ Benvinguts a l'osmosi wiki!
 Objectiu: **instal·lar un sistema d'osmosi inversa domestic**
 
 # Introducció al aigua pura
-[Resum] (https://github.com/wtebbens/osmosis/wiki/El-Agua-y-Tu-Salud) del llibre "_El Agua y Tu Salud_", Allen E. Bank y Carlson Wade. Encara que el llibre no és el més actual ni profunditza massa, ens dona una idea de la contaminació de l'aigua i les maneres per purificar-ho. Aígua és vida i es crucial que tinguem la millor qualitat d'aigua per tenir una bona salut. Aquest llibre proposa que el millor és l'aigua pura (destil·lada). Malgrat això pensem que l'instal·lació d'un equip d'osmosi inversa és més factible i sent de cinc etapes combina l'osmosi amb quatre processos de purificació complementaris per arribar a un aigua molt neta i saludable.
+[Resum] (https://github.com/wtebbens/osmosis/wiki/El-Agua-y-Tu-Salud) del llibre "_El Agua y Tu Salud_", Allen E. Bank y Carlson Wade. Encara que el llibre no és el més actual ni profunditza massa, ens dona una idea de la contaminació de l'aigua i les maneres per purificar-ho. Aigua és vida i es crucial que tinguem la millor qualitat d'aigua per tenir una bona salut. Aquest llibre proposa que el millor és l'aigua pura (destil·lada). Malgrat això pensem que l'instal·lació d'un equip d'osmosi inversa és més factible i sent de cinc etapes combina l'osmosi amb quatre processos de purificació complementaris per arribar a un aigua molt neta i saludable.
 
 # Requeriments bàsics:
 * volem tenir aigua potable i saludable, sense residus. En el nostre cas actual estem comprant garrafes d'aigua que no ens agrada ni per la logística, el cost monetari i ambiental, l'espai que ocupa a casa, ni el model de privatització d'aigua. La solució més ben feta serà instal·lar un equip d'osmosi inversa
@@ -80,10 +80,10 @@ Hi han tres games:
 * [Hidrotek compacta RO-50G-NT02](http://www.depuragua.com/fr/home/50-osmose-inverse-residentiel-compact-pompe-n02t.html): 139€
 
 # La meva elecció
-Tenint en compte molts dels variables que hem vist abans, he triat un model compacte i conegut, amb els filtres i membrana de tamanys estàndards, que facilitarà el manteniment. El model en concret és la [CM CS de Ionfilter](http://www.e-purificador.es/osmosis-compacta/60-osmosis-domestica-compacta-cm.html), per 204 Euros (incl IVA) està prou bé. Pot ser que hi ha models que son una mica més eficients en el consum d'aigua, però venen amb preus molt més elevats. En la mateixa botiga online [e-purificador.es](http://www.e-purificador.es/grifos-osmosis/58-grifo-3-vias-osmosis.html) he triat també una aixeta de tres vies, per substituir la que tenim. 
+![](https://cloud.githubusercontent.com/assets/1379620/3751266/8f6c50cc-17fd-11e4-81ff-0a64ed1cbd34.png)Tenint en compte molts dels variables que hem vist abans, he triat un model compacte i conegut, amb els filtres i membrana de tamanys estàndards, que facilitarà el manteniment. El model en concret és la [CM CS de Ionfilter](http://www.e-purificador.es/osmosis-compacta/60-osmosis-domestica-compacta-cm.html), per 204 Euros (incl IVA) està prou bé. Pot ser que hi ha models que son una mica més eficients en el consum d'aigua, però venen amb preus molt més elevats. En la mateixa botiga online [e-purificador.es](http://www.e-purificador.es/grifos-osmosis/58-grifo-3-vias-osmosis.html) he triat també una aixeta de tres vies, per substituir la que tenim. 
 
 # Instal·lació
-He substituït l'aixeta per la nova de tres vies. He connectat l'entrada d'aigua, la sortida de desaigüe i la sortida a l'aixeta d'aigua osmotitzada. No és la meva feina habitual i m'ha costat dues hores. 
+![](https://cloud.githubusercontent.com/assets/1379620/3751270/9237fb6c-17fd-11e4-8433-a5e64626b807.png)He substituït l'aixeta per la nova de tres vies. He connectat l'entrada d'aigua, la sortida de desaigüe i la sortida a l'aixeta d'aigua osmotitzada. No és la meva feina habitual i m'ha costat dues hores. 
 
 Després he fet la neteja de tot l'equip (la "higienització") i he muntat el filtre d'osmosis en el seu cartutxo. Aquest procés de neteja s'ha de fer cada any quan canviàs els filtres i cada aprox. 3 anys quan canvies l'element d'osmosis. Doncs també m'ha costat unes 2 hores. I millor fer-ho ben fet, que deixar residus del desinfectant dins de la maquina ;-)
 
