@@ -5,6 +5,8 @@ Objectiu: **instal·lar un sistema d'osmosi inversa domestic**
 # Introducció a l'aigua pura
 [Resum] (https://github.com/wtebbens/osmosis/wiki/El-Agua-y-Tu-Salud) del llibre "_El Agua y Tu Salud_", Allen E. Bank y Carlson Wade (fantàstic regal d'en Joan Pau). Encara que el llibre no és el més actual ni profunditza massa, ens dóna una idea de la contaminació de l'aigua i les maneres per purificar-la. L'aigua és vida i és crucial que tinguem la millor qualitat d'aigua per tenir una bona salut. Aquest llibre proposa que el millor és l'aigua pura (destil·lada). Malgrat això pensem que l'instal·lació d'un equip d'osmosi inversa és més factible i sent de cinc etapes combina l'osmosi amb quatre processos de purificació complementaris per arribar a un aigua molt neta i saludable.
 
+Hi ha opinions critiques contra l'osmosi inversa, com veieu en [aquest web] (http://es.mustknowhow.com/calidad-del-agua/pros-y-contras-de-los-sistemas-de-osmosis-inversa-de-purificacion-de-agua) que posa pros i contras.
+
 # Requeriments bàsics:
 * volem tenir aigua potable i saludable, sense residus. En el nostre cas actual estem comprant garrafes d'aigua que no ens agrada ni per la logística, el cost monetari i ambiental, l'espai que ocupa a casa, ni el model de privatització d'aigua. La solució més ben feta serà instal·lar un equip d'osmosi inversa
 * no cal purificar tota l'aigua de casa: per la dutxa i altres usos ja està bé l'aigua directa de l'aixeta
